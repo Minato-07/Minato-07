@@ -25,7 +25,7 @@
 
 ### 🎓 CG Calculator
 > A fast and simple CGPA calculator for students  
-- 🔗 Live: *[(add link if available)](https://minato-07.github.io/scgpa-calculator/)*
+- 🔗 Live: *(https://minato-07.github.io/scgpa-calculator/)*
 - ⚡ Features:
   - Quick grade calculation
   - Easy input system
